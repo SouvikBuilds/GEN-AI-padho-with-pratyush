@@ -1,0 +1,95 @@
+# JOHN DOE
+**Software Developer | MERN Stack Developer**
+
+Email: john.doe@example.com  
+Phone: +91 9876543210  
+Location: Kolkata, West Bengal  
+GitHub: github.com/johndoe  
+LinkedIn: linkedin.com/in/johndoe
+
+---
+
+## PROFESSIONAL SUMMARY
+
+Motivated Computer Science student with a strong interest in software development and problem-solving. Experienced in building full-stack web applications using MongoDB, Express.js, React.js, and Node.js. Familiar with REST APIs, authentication, and database management. Looking for opportunities to apply technical knowledge in real-world projects.
+
+## EDUCATION
+
+**Bachelor of Technology in Computer Science**  
+ABC Institute of Technology, Kolkata  
+2024 – Present  
+CGPA: 8.2/10
+
+**Higher Secondary Education**  
+XYZ Higher Secondary School  
+2024  
+Percentage: 88%
+
+## TECHNICAL SKILLS
+
+- Programming Languages: JavaScript, Python, C, C++
+- Frontend: React.js, HTML5, CSS3, Tailwind CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB, MySQL
+- Tools: Git, GitHub, Postman, VS Code
+- Concepts: Data Structures, REST APIs, Object-Oriented Programming
+
+## PROJECTS
+
+### 1. E-Commerce Web Application
+**Technologies:** React.js, Node.js, Express.js, MongoDB
+
+- Developed a full-stack e-commerce application.
+- Implemented user authentication and authorization.
+- Created REST APIs for product management.
+- Integrated MongoDB for storing user and product information.
+- Built a responsive frontend interface.
+
+### 2. Task Management Application
+**Technologies:** React.js, Node.js, MongoDB
+
+- Created a task management application for organizing daily activities.
+- Implemented CRUD functionality.
+- Added user authentication.
+- Designed a responsive user interface.
+
+### 3. Weather Application
+**Technologies:** HTML, CSS, JavaScript
+
+- Developed a weather application using a public weather API.
+- Displayed temperature, humidity, and weather conditions.
+- Implemented search functionality for different cities.
+
+## EXPERIENCE
+
+**Web Development Intern – Tech Solutions Pvt. Ltd.**  
+June 2025 – August 2025
+
+- Assisted in developing frontend components.
+- Worked with REST APIs.
+- Collaborated with team members on application development.
+- Fixed minor UI bugs and improved application responsiveness.
+
+## CERTIFICATIONS
+
+- Introduction to Python Programming – Coursera
+- Web Development Fundamentals – Udemy
+- JavaScript Essentials – Cisco Networking Academy
+
+## ACHIEVEMENTS
+
+- Participated in an inter-college hackathon.
+- Completed more than 100 coding problems on online coding platforms.
+- Developed multiple personal projects.
+
+## SOFT SKILLS
+
+- Problem Solving
+- Team Collaboration
+- Communication
+- Time Management
+- Adaptability
+
+## DECLARATION
+
+I hereby declare that the information provided above is true and accurate to the best of my knowledge.
